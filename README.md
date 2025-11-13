@@ -1,0 +1,1 @@
+A simple Todo app using React, TypeScript, Vite, and Tailwind. The goal is to learn how TypeScript works with React and the benefits it adds, like type safety and fewer bugs. The app only supports adding and deleting todos to keep the focus on understanding TS in real development.
